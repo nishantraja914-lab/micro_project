@@ -1,0 +1,73 @@
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: rgb(14, 78, 134);
+    color: rgb(40, 30, 25);
+}
+
+/* Navbar */
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: blanchedalmond;
+    padding: 15px 30px;
+}
+
+nav h2{
+    margin: 0;
+    color: crimson;
+    font-size: 28px;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: darkblue;
+    font-weight: bold;
+}
+
+nav ul li a:hover{
+    color: darkred;
+}
+
+/* Header */
+header{
+    background-color: #9fe3e7;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+header h1{
+    margin: 0;
+    font-size: 40px;
+}
+
+/* Section */
+section{
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px black;
+}
+
+/* Projects */
+#projects p{
+    color: rgb(255, 105, 180);
+}
+
+/* Footer */
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
